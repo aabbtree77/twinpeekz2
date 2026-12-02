@@ -29,7 +29,9 @@ Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.
 > On and on<br>
 > Does anybody know what we are looking for?<br>
 
-Nim 3 is emerging, with better everything, but does this matter anymore? See [Yan Chernikov's Basalt Game Engine written with AI](https://www.youtube.com/watch?v=LazYwaT2yKw), it will make you rethink the whole programming.
+Nim 3 is emerging, with better everything, but it is such a mess. A brilliant personal constructor, but also quite an anti-Go, sadly. 
+
+See also [Yan Chernikov's Basalt Game Engine written with AI](https://www.youtube.com/watch?v=LazYwaT2yKw), stimulates some thinking, what we value, where this is moving.
 
 ## Dependencies and Compilation
 
