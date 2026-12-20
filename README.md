@@ -32,15 +32,13 @@ However, [heavy loops](https://github.com/edin/raytracer) are always 2-3x slower
 
 Nim 3 is emerging. It improves polymorphism, concurrency, nil-safety.
 
-The downsides? Galactic complexity, perpetually in limbo (Nim 2 vs Nim 3), competes with D. Nim and D are very similar in purpose, ergonomics, and tiny community sizes. D has more mature concurrency. 
+The downsides? Galactic complexity, perpetually in limbo (Nim 2 vs Nim 3). D is more mature and conservative. D has more mature concurrency, "deeper constness", no macros, but it is also enormously complex and hard to read. The whole "better C/C++" space is doomed in this sense.
 
 > Empty spaces, what are we living for?<br>
 > Abandoned places, I guess we know the score<br>
 > On and on<br>
 > Does anybody know what we are looking for?<br>
 
-
-[Write in C?](https://www.youtube.com/watch?v=1S1fISh-pag&list=RD1S1fISh-pag&start_radio=1)
 
 ## Dependencies and Compilation
 
