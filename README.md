@@ -22,16 +22,25 @@ For RTX cards, [RustBakedVoxelLighting](https://github.com/SamG-Coder/RustBakedV
 
 [Luz](https://github.com/hadryansalles/Luz) and [PlainRenderer](https://github.com/Gaukler/PlainRenderer/tree/master) use heavier Frostbite-2015 style methods.
 
-Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.org/t/11881), [frag](https://forum.nim-lang.org/t/13931), [polyworld](https://github.com/softmax-universe/polyworld), [alasgar](https://github.com/abisxir/alasgar)...
+See also [Yan Chernikov's Basalt Game Engine written with AI.](https://www.youtube.com/watch?v=LazYwaT2yKw)
+
+Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.org/t/11881), [frag](https://forum.nim-lang.org/t/13931), [polyworld](https://github.com/softmax-universe/polyworld), [alasgar](https://github.com/abisxir/alasgar)... 
+
+Why Nim? Go is no longer into simplicity/fast compilation, even F# with .NET looks like a better option now.
+
+However, [heavy loops](https://github.com/edin/raytracer) are always 2-3x slower in Go/F#. Nim introduces `object` vs `ref object` games which make code cleaner and faster. Unlike Go, Nim is also very succinct, largely due to the UFCS and exceptions, just like D.
+
+Nim 3 is emerging. It improves polymorphism, concurrency, nil-safety.
+
+The downsides? Galactic complexity, perpetually in limbo (Nim 2 vs Nim 3), competes with D. Nim and D are very similar in purpose, ergonomics, and tiny community sizes. D has more mature concurrency. 
 
 > Empty spaces, what are we living for?<br>
 > Abandoned places, I guess we know the score<br>
 > On and on<br>
 > Does anybody know what we are looking for?<br>
 
-Nim 3 is emerging, with better everything, but it is such a mess. A brilliant personal constructor, but also quite an anti-Go, sadly. 
 
-See also [Yan Chernikov's Basalt Game Engine written with AI](https://www.youtube.com/watch?v=LazYwaT2yKw), stimulates some thinking, what we value, where this is moving.
+[Write in C?](https://www.youtube.com/watch?v=1S1fISh-pag&list=RD1S1fISh-pag&start_radio=1)
 
 ## Dependencies and Compilation
 
