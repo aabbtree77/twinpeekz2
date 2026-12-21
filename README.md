@@ -26,13 +26,11 @@ See also [Yan Chernikov's Basalt Game Engine written with AI.](https://www.youtu
 
 Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.org/t/11881), [frag](https://forum.nim-lang.org/t/13931), [polyworld](https://github.com/softmax-universe/polyworld), [alasgar](https://github.com/abisxir/alasgar)... 
 
-Why Nim? Go is no longer into simplicity/fast compilation, even F# with .NET looks like a better option now.
-
-However, [heavy loops](https://github.com/edin/raytracer) are always 2-3x slower in Go/F#. Nim introduces `object` vs `ref object` games which make code cleaner and faster. Unlike Go, Nim is also very succinct, largely due to the UFCS and exceptions, just like D.
+Why Nim? Go is no longer into simplicity/fast compilation. If we fracture codebases into pre- and post-generics/iterators, then why not use a language which has had them from the get-go and offers even more. Also, [heavy loops](https://github.com/edin/raytracer) are always 2-3x slower in Go/F#. Nim introduces `object` vs `ref object` games which make code cleaner and faster. Unlike Go, Nim is also very succinct, largely due to the UFCS and exceptions, just like D.
 
 Nim 3 is emerging. It improves polymorphism, concurrency, nil-safety.
 
-The downsides? Galactic complexity, perpetually in limbo (Nim 2 vs Nim 3). D is more mature and conservative. D has more mature concurrency, "deeper constness", no macros, but it is also enormously complex and hard to read. The whole "better C/C++" space is doomed in this sense.
+The downsides? Galactic complexity, perpetually in limbo (Nim 2 vs Nim 3). D is more mature and conservative. D's fibers are not goroutines, but still something, and vibe.d approximates Go's net/http, while Nim has only experiments which mean nothing. D has deeper constness, no macros, but it is also enormously complex and hard to read.
 
 > Empty spaces, what are we living for?<br>
 > Abandoned places, I guess we know the score<br>
