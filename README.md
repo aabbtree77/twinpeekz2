@@ -26,13 +26,13 @@ See also [Yan Chernikov's Basalt Game Engine written with AI.](https://www.youtu
 
 Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.org/t/11881), [frag](https://forum.nim-lang.org/t/13931), [polyworld](https://github.com/softmax-universe/polyworld), [alasgar](https://github.com/abisxir/alasgar)... 
 
-Why Nim? Go is no longer into simplicity/fast compilation. If we fracture codebases into pre- and post-generics/iterators, then why not use a language which has had them from the get-go and offers even more, esp. when [heavy loops](https://github.com/edin/raytracer) are always 2-3x slower in Go/F#. Nim introduces `object` vs `ref object` games (`struct` vs `class` in D) which make code cleaner and faster. Unlike Go, Nim and D are also very succinct, largely due to the UFCS, exceptions, and all sorts of overloading.
+Why Nim? Go is no longer into simplicity/fast compilation. If we fracture codebases into pre- and post-generics/iterators, then why not use a language which has had them from the get-go and offers even more, esp. when [heavy loops](https://github.com/edin/raytracer) are always 2-3x slower in Go/F#. Nim introduces `object` vs `ref object` games (`struct` vs `class` in D) which make code cleaner and faster. Unlike Go, Nim and D are also very succinct, largely due to the UFCS, exceptions, and operator overloading. Also less shared mutation, and the sum types.
 
 Nim 3 is emerging. It improves polymorphism, concurrency, nil-safety.
 
-The downsides? Galactic complexity. You can read how to use trampolines (in e.g. GLFW) to turn `{.cdecl}` into `{.closure}`, macros are everywhere and they are "a joy" to read and debug, not to mention they push essential language features into obscure 3rd party libs, just like in the Clojure community. Move semantics, borrowing, pragmas (effects). Concurrency is a mess.
+The downsides? Galactic complexity. Trampolines to turn `{.cdecl}` into `{.closure}` (e.g. when using GLFW), macros are "a joy" to read and debug, lots of DIY and digging in obscure 3rd party libs.
 
-D is more mature and conservative. D's fibers are not goroutines, but still something, and vibe.d approximates Go's net/http, while Nim has only experiments which mean nothing. D has deeper constness, no macros, but it is also enormously complex and hard to read/debug with so many extra mechanisms and attributes (type qualifiers, effects).
+D is more mature and conservative. D's fibers are not goroutines, but still something, and vibe.d approximates Go's net/http, while Nim has only experiments which mean nothing. D has deeper constness, no macros, but it is also enormously complex and hard to read/debug": destructors, multiple interfaces, attributes (type qualifiers, effects)...
 
 > Empty spaces, what are we living for?<br>
 > Abandoned places, I guess we know the score<br>
@@ -40,6 +40,10 @@ D is more mature and conservative. D's fibers are not goroutines, but still some
 > Does anybody know what we are looking for?<br>
 
 The best is Go v1.17, or Go + AI - (generics and iterators). Keep cancellation and goroutines at minimum, YAGNI. The downside is potentially 2-3x slower code (compared to optimized Nim or D), but one bites the bullet to keep sanity, see e.g. [Kaiju 3D Engine](https://www.youtube.com/watch?v=2rs-LD9s7Js) and other links provided in my 2026 update to [twinpeekz](https://github.com/aabbtree77/twinpeekz).
+
+If we allow 2-3x slow down, why not F#? Less shared mutation, more structured concurrency, sum types, very succinct language. .NET is not as inefficient or non-portable as we believe. Still, F# is a big language with too many ways to do everything, with OO and C# data structures. Type inference can get annoying (think C++ auto). People are into math/abstractions (parser combinators, composition, Chris Okasaki, Bartosz Milewski, Philip Wadler...).
+
+There is also [Lisette](https://lisette.run/) which fixes some Go warts and allows to reuse Go libs, but somehow I do not believe in it. Surprisingly, succinctness or sum types are not that important. Go is a mess, but its code normally splits into directories (packages) per feature, a single file will typically handle, say, a single HTTP route. If it grows with needless-looking error handling, it is not a problem and only natural. You do not care if a function call takes one or 4 lines to write, you do not ask if X is immutable and how well it composes with Y because there are more important problems to solve. This is not mathematics or Ruby with Sinatra.
 
 ## Dependencies and Compilation
 
