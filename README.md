@@ -18,25 +18,18 @@ This is a rewrite of [the Go code (2021)](https://github.com/aabbtree77/twinpeek
 
 ## 2026 Update
 
-For RTX cards, [RustBakedVoxelLighting](https://github.com/SamG-Coder/RustBakedVoxelLighting) provides KillZone-2014 style volumetric lighting.
+For RTX cards, [RustBakedVoxelLighting (Rust, Vulkan)](https://github.com/SamG-Coder/RustBakedVoxelLighting) provides KillZone-2014 style volumetric lighting.
 
-[Luz](https://github.com/hadryansalles/Luz) and [PlainRenderer](https://github.com/Gaukler/PlainRenderer/tree/master) use heavier Frostbite-2015 style methods.
+[Luz (C++, Vulkan)](https://github.com/hadryansalles/Luz) and [PlainRenderer (C++, Vulkan)](https://github.com/Gaukler/PlainRenderer/tree/master) use heavier Frostbite-2015 style methods.
 
-See also [Yan Chernikov's Basalt Game Engine written with AI.](https://www.youtube.com/watch?v=LazYwaT2yKw)
-
-Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.org/t/11881), [frag](https://forum.nim-lang.org/t/13931), [polyworld](https://github.com/softmax-universe/polyworld), [alasgar](https://github.com/abisxir/alasgar)... 
-
-Why Nim? [Loops](https://github.com/edin/raytracer) can be 2-3x slower in Go/F#.
-
-The downside is galactic complexity. Trampolines to turn `{.cdecl}` into `{.closure}` and all that.
-
-D is more mature and conservative. D's fibers are not goroutines, but still something, and vibe.d approximates Go's net/http, while Nim has only experiments which mean nothing. D has deeper constness, no macros, but it is also enormously complex.
+Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.org/t/11881), [frag](https://forum.nim-lang.org/t/13931), [polyworld](https://github.com/softmax-universe/polyworld), [alasgar](https://github.com/abisxir/alasgar)... All extremely complex one-man projects lacking 3D volumetrics.
 
 > Empty spaces, what are we living for?<br>
 > Abandoned places, I guess we know the score<br>
 > On and on<br>
 > Does anybody know what we are looking for?<br>
 
+D has [Dagon (OpenGL, SDL2)](https://github.com/gecko0307/dagon/) which supports KillZone-2014 style volumetric lighting. [Dagon2 (Vulkan, SDL3)](https://github.com/gecko0307/dagon2) is not there yet, but I would even prefer OpenGL, less complexity, more reachability and maturity, easier to port to WebGL2, better with AI. Start with [dagon-sponza](https://github.com/gecko0307/dagon-sponza/) and beef it up with all the Dagon features you need.
 
 ## Dependencies and Compilation
 
@@ -384,9 +377,7 @@ The third option is remarkably simple. Set mydata.f(...) instead of the usual f(
 
     [The forum](https://forum.nim-lang.org/t/8333), [documentation](https://nim-lang.org/docs/tut2.html)
     
-    [treeform](https://github.com/treeform?tab=repositories), [capocasa](https://github.com/capocasa?tab=repositories), [guzba](https://github.com/guzba?tab=repositories), [dom96](https://github.com/dom96?tab=repositories), [Niminem](https://github.com/Niminem?tab=repositories), [elcritch](https://github.com/elcritch?tab=repositories), [jmgomez](https://github.com/jmgomez?tab=repositories), [planetis-m](https://github.com/planetis-m?tab=repositories), [yglukhov](https://github.com/yglukhov?tab=repositories)...
-
-    [What is special about Nim?](https://hookrace.net/blog/what-is-special-about-nim/)
+    [treeform](https://github.com/treeform?tab=repositories), [capocasa](https://github.com/capocasa?tab=repositories), [guzba](https://github.com/guzba?tab=repositories), [dom96](https://github.com/dom96?tab=repositories), [Niminem](https://github.com/Niminem?tab=repositories), [elcritch](https://github.com/elcritch?tab=repositories), [jmgomez](https://github.com/jmgomez?tab=repositories), [planetis-m](https://github.com/planetis-m?tab=repositories), [yglukhov](https://github.com/yglukhov?tab=repositories), [puffball1567](https://github.com/puffball1567/)...
 
     [Nim Nuggets: Systems Programming & Metaprogramming Magic](https://www.youtube.com/watch?v=d2VRuZo2pdA&t=15s&ab_channel=StrangeLoopConference)
 
