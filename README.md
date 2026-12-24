@@ -22,18 +22,30 @@ For RTX cards, [RustBakedVoxelLighting (Rust, Vulkan)](https://github.com/SamG-C
 
 [Luz (C++, Vulkan)](https://github.com/hadryansalles/Luz) and [PlainRenderer (C++, Vulkan)](https://github.com/Gaukler/PlainRenderer/tree/master) use heavier Frostbite-2015 style methods.
 
-Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.org/t/11881), [frag](https://forum.nim-lang.org/t/13931), [polyworld](https://github.com/softmax-universe/polyworld), [alasgar](https://github.com/abisxir/alasgar)...
+Problem is, C++ and Rust are needlessly complex languages.
+
+Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.org/t/11881), [frag](https://forum.nim-lang.org/t/13931), [polyworld](https://github.com/softmax-universe/polyworld), [alasgar](https://github.com/abisxir/alasgar)... 
+
+Ultimately, Nim's complexity is on par with C++/Rust, but so much less maturity and no solid 3D engines.
 
 > Empty spaces, what are we living for?<br>
 > Abandoned places, I guess we know the score<br>
 > On and on<br>
 > Does anybody know what we are looking for?<br>
 
-We are looking for D actually.
+What about D?
 
-D has [Dagon (OpenGL, SDL2)](https://github.com/gecko0307/dagon/) which supports KillZone-2014 style volumetric lighting. [Dagon2 (Vulkan, SDL3)](https://github.com/gecko0307/dagon2) is not there yet, but there is [Dawnforge (WebGPU, SDL3)](https://github.com/leotada/dawnforge/) with this type of volumetric lighting. OpenGL still makes a lot of sense: less complexity, more reachability, better with AI. Start with [dagon-sponza](https://github.com/gecko0307/dagon-sponza/) and beef it up with all the Dagon features. There is no need for the Nim code below. 
+D has [Dagon (OpenGL, SDL2)](https://github.com/gecko0307/dagon/) which supports KillZone-2014 style volumetric lighting. [Dagon2 (Vulkan, SDL3)](https://github.com/gecko0307/dagon2) is not there yet, but there is [Dawnforge (WebGPU, SDL3)](https://github.com/leotada/dawnforge/) with this type of volumetric lighting. One can start with [dagon-sponza](https://github.com/gecko0307/dagon-sponza/) and beef it up with all the Dagon features. Still, Dagon is over 100 KLOC, Dawnforge over 150KLOC, custom containers, custom GC, component registries and all.
 
-This talk is also incredible: [Building a 3D Game Engine with D by Lewis Nicolle](https://www.youtube.com/watch?v=P6M_psWzo60&t=836s). It discusses a 3D game with one Portal-inspired mechanic. The QA part is also very insightful about what matters and what does not.
+This talk is something: [Building a 3D Game Engine with D by Lewis Nicolle](https://www.youtube.com/watch?v=P6M_psWzo60&t=836s). It discusses a 3D game with one Portal-inspired mechanic, very pragmatic and non-dogmatic: it is OK to have GC and older single-threaded graphics APIs in modern era.
+
+Still, D is on par with C++, Rust, and Nim, complexity wise. More mature than Nim, cleans a lot of C++, but still a lot of accidental complexity. Galactic complexity! Also there is something odd about these communities: people are into CTFE-based inspectors, serializers, DLL reloaders, VTable custom GC hook meta-something shenanigans.
+
+My final verdict.
+
+Avoid this entire "systems programming" space. Avoid complex languages and complex engines. **Ignore this repo.** We have no end to complex languages: Ada, ATS, Zig, C3, Odin, Crystal, Jai, Carbon, Koka... more and more will appear of this endless needless complicated bloat.
+
+If I was pressed hard to stay in this space I would hesitate between C and D, but the answer is probably this: do not be afraid of a GC. It is also great to have dynamic and associative arrays built in the language. Write a custom 3D engine in Go v1.17 or even C#/Java, optimize for cache uniformity later when the need arises, if it arises at all. KISS, YAGNI, rely on measurement, not beliefs. Do not bother with "not nil", sum types, read only values, composition, "the right way", or that Go is "not suitable" for 3D. 
 
 ## Dependencies and Compilation
 
