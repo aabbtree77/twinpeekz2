@@ -22,14 +22,18 @@ For RTX cards, [RustBakedVoxelLighting (Rust, Vulkan)](https://github.com/SamG-C
 
 [Luz (C++, Vulkan)](https://github.com/hadryansalles/Luz) and [PlainRenderer (C++, Vulkan)](https://github.com/Gaukler/PlainRenderer/tree/master) use heavier Frostbite-2015 style methods.
 
-Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.org/t/11881), [frag](https://forum.nim-lang.org/t/13931), [polyworld](https://github.com/softmax-universe/polyworld), [alasgar](https://github.com/abisxir/alasgar)... All extremely complex one-man projects lacking 3D volumetrics.
+Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.org/t/11881), [frag](https://forum.nim-lang.org/t/13931), [polyworld](https://github.com/softmax-universe/polyworld), [alasgar](https://github.com/abisxir/alasgar)...
 
 > Empty spaces, what are we living for?<br>
 > Abandoned places, I guess we know the score<br>
 > On and on<br>
 > Does anybody know what we are looking for?<br>
 
-D has [Dagon (OpenGL, SDL2)](https://github.com/gecko0307/dagon/) which supports KillZone-2014 style volumetric lighting. [Dagon2 (Vulkan, SDL3)](https://github.com/gecko0307/dagon2) is not there yet, but I would even prefer OpenGL, less complexity, more reachability and maturity, easier to port to WebGL2, better with AI. Start with [dagon-sponza](https://github.com/gecko0307/dagon-sponza/) and beef it up with all the Dagon features you need.
+We are looking for D actually.
+
+D has [Dagon (OpenGL, SDL2)](https://github.com/gecko0307/dagon/) which supports KillZone-2014 style volumetric lighting. [Dagon2 (Vulkan, SDL3)](https://github.com/gecko0307/dagon2) is not there yet, but there is [Dawnforge (WebGPU, SDL3)](https://github.com/leotada/dawnforge/) with this type of volumetric lighting. OpenGL still makes a lot of sense: less complexity, more reachability, better with AI. Start with [dagon-sponza](https://github.com/gecko0307/dagon-sponza/) and beef it up with all the Dagon features. There is no need for the Nim code below. 
+
+This talk is also incredible: [Building a 3D Game Engine with D by Lewis Nicolle](https://www.youtube.com/watch?v=P6M_psWzo60&t=836s). It discusses a 3D game with one Portal-inspired mechanic. The QA part is also very insightful about what matters and what does not.
 
 ## Dependencies and Compilation
 
@@ -403,7 +407,7 @@ The third option is remarkably simple. Set mydata.f(...) instead of the usual f(
     
     [D vs Nim (timotheecour)](https://github.com/timotheecour/D_vs_nim/)
     
-    [What ever happened to move semantics?](https://forum.dlang.org/thread/mailman.994.1709000944.3719.digitalmars-d@puremagic.com?page=1)
+    [D: What ever happened to move semantics?](https://forum.dlang.org/thread/mailman.994.1709000944.3719.digitalmars-d@puremagic.com?page=1)
 
     [I'm excited for Nim's future!](https://www.youtube.com/watch?v=R9xTgT30pZU)
     
