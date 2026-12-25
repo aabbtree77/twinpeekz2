@@ -31,13 +31,13 @@ Nim now has more options for 3D rendering: [semicongine](https://forum.nim-lang.
 
 What about D? DMD will compile D 10x faster than Nim/Rust/C++, which is a huge boon in the age of AI. D is also more mature and it has more solid 3D engines: [Dagon (OpenGL, SDL2)](https://github.com/gecko0307/dagon/) and [Dawnforge (WebGPU, SDL3)](https://github.com/leotada/dawnforge/) support KillZone-2014 style volumetric lighting. One can start with [dagon-sponza](https://github.com/gecko0307/dagon-sponza/) and beef it up with all the Dagon rendering features. 
 
-[Building a 3D Game Engine with D by Lewis Nicolle](https://www.youtube.com/watch?v=P6M_psWzo60&t=836s) discusses a 3D game with one Portal-inspired mechanic. The development is pragmatic: it is OK to ignore @nogc and use D3D11 in the modern era. However, not pragmatic enough: it gets into needless complications with DLL reloading.
+[Building a 3D Game Engine with D by Lewis Nicolle](https://www.youtube.com/watch?v=P6M_psWzo60&t=836s) discusses a 3D game with one Portal-inspired mechanic. The development is pragmatic: it is OK to ignore @nogc and use D3D11 in the modern era. Needless complications with DLL reloading.
 
 D and Nim are still galactic complexity.
 
 Avoid system programming languages. **Ignore this repo.** This was a mistake. 
 
-Do not be afraid of a GC. Write in Go v1.17, optimize later when the need arises, if it arises at all. KISS, YAGNI, rely on measurement, not beliefs. Do not bother with "not nil", sum types, read only values, composition, "the right way", or that Go is "not suitable" for 3D. 
+Do not be afraid of a GC. Write in Go v1.17, optimize later when the need arises, if it arises at all. KISS, YAGNI, rely on measurement, not beliefs. Do not bother with "not nil", sum types, immutability, structural concurrency, composition, "the right way", or that Go is "not suitable" for 3D. 
 
 ## Dependencies and Compilation
 
